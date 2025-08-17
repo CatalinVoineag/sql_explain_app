@@ -30,6 +30,7 @@ gem "solid_cable"
 
 gem "redis"
 gem 'rails_semantic_logger', group: %w[development production]
+gem 'bullet'
 
 # Reduces boot times through caching; required in config/boot.rb
 gem "bootsnap", require: false

@@ -12,6 +12,12 @@
     <p>
       <%= link_to "Show this user", user %>
     </p>
+
+    <%= user.comments.each do |comment| %> 
+    <p>
+      Comment: <%= comment.body %>
+    </p>
+    <% end %>
   <% end %>
 </div>
 
